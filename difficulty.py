@@ -1,4 +1,4 @@
-# difficulty.py(V1.3-Alpha)
+# difficulty.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 

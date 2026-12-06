@@ -1,4 +1,4 @@
-# ols(V1.3-Alpha)
+# ols.py
 import time
 import random
 import config

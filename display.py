@@ -1,4 +1,4 @@
-# display.py(V1.3-public)
+# display.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 

@@ -1,4 +1,4 @@
-#config(V1.3-Alpha)
+#config
 NameList = []
 KeyList = []
 ScoreList = []

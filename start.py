@@ -1,4 +1,4 @@
-#start.py(V1.3-Alpha)
+#start.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 

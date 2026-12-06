@@ -1,4 +1,4 @@
-# practice.py(V1.3-Alpha)
+# practice.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 

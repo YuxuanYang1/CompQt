@@ -1,4 +1,4 @@
-# main.py(V1.3-public)
+# main.py
 import sys
 import os
 import warnings

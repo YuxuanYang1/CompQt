@@ -1,4 +1,4 @@
-# login.py(V1.3-public)
+# login.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 

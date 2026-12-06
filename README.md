@@ -1,19 +1,16 @@
 # CompQt(The Qt version of Comp)
-一个计算练习小程序，这是一个高中生的```python```编写试做。<br/>
-当前主入口为```main```，不过你仍需下载其他文件，因为它们互相关联。<br/>
+一个计算练习小程序，这是一个高中生的`python`编写试做。<br/>
+当前主入口为`main`，不过你仍需下载其他文件，因为它们互相关联。<br/>
 我会在心情好时更新。
 
 # 0.介绍 introduction
-```
 - 编写语言：python(3.8)
 - 库依赖：pyqt5
 - 主入口：main.py
-```
-```
+
 - Writing language: python (3.8) 
 - Library dependency: pyqt5
 - Main entry: main.py
-```
 
 # 1. 更新历史 update hiatory
 ```
@@ -63,7 +60,5 @@ V1.3-start 2026.9.26
 V1.3-Alpha 2026.10.2
   fixed and added some functions
 ```
-Lastest Update:2026.10.2
-Current Version:V1.3-Alpha-10021550
-
+---
 (2026.11.29,YuxuanYang1)

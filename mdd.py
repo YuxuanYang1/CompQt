@@ -1,4 +1,4 @@
-# mdd.py(V1.3-Alpha)
+# mdd.py
 from PyQt5.QtCore import Qt
 from PyQt5.QtWidgets import (QDialog, QVBoxLayout, QHBoxLayout,
                              QLabel, QPushButton, QRadioButton,

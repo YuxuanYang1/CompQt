@@ -1,4 +1,4 @@
-#menu.py(V1.3-Alpha)
+#menu.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 

@@ -1,4 +1,4 @@
-# admin.py(V1.3-public)
+# admin.py
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
