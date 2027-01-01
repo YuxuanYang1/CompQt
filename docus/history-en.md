@@ -1,0 +1,20 @@
+### Update History
+- V1.3-Alpha
+    - Fixed and added some features
+- V1.3-start
+    - Successfully achieved graphical interface, moving away from command line.
+    - Uploaded to GitHub and made some corrections
+- V1.2
+    - It has been implemented in a modular mode.
+- V1.1
+    - Some new features have been added.
+- V1.0
+    - Some known bugs were fixed with the help of tools, and the basic timing and statistics functions were repaired.
+    - Use external storage to retain data.
+- V0-Beta
+    - Fixed some known bugs.
+    - Enhance timing and basic statistical functions (to be improved).
+- V0-Alpha
+    - Based on the V0-pre version of the framework, further refinements were made, with the addition of usable functions (integer addition and multiplication) for the first time, though the codebase expanded significantly.
+    - Compress the code while adding integer subtraction exercises.  
+    - Improve password protection.

@@ -1,4 +1,4 @@
-#config
+#config.py
 NameList = []
 KeyList = []
 ScoreList = []
